@@ -1,3 +1,266 @@
 {
- "items": {}
+ "source": "Directorate General of Foreign Trade, dgft.gov.in",
+ "updated": "2026-12-18T09:29+05:30",
+ "labels": {
+  "notification": "Notification",
+  "public-notice": "Public notice",
+  "trade-notice": "Trade notice",
+  "circular": "Policy circular"
+ },
+ "pages": {
+  "notification": "https://www.dgft.gov.in/CP/?opt=notification",
+  "public-notice": "https://www.dgft.gov.in/CP/?opt=public-notice",
+  "trade-notice": "https://www.dgft.gov.in/CP/?opt=trade-notice",
+  "circular": "https://www.dgft.gov.in/CP/?opt=circular"
+ },
+ "items": {
+  "notification": [
+   {
+    "number": "54/2026-27",
+    "title": "Amendment in import policy condition for raw sugar under Exim Code 170114 of Chapter 17 of Schedule-I (Import Policy) of ITC (HS), 2022 – reg.",
+    "date": "2026-12-12",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/f134410a-4c01-4324-aace-fc0503d1b733/Notification%20No-54%20(1).pdf"
+   },
+   {
+    "number": "52/2026-27",
+    "title": "Amendment in Import Policy Condition of Specific items covered under Chapter 29 of ITC (HS) 2022, Schedule-I (Import Policy)-reg.",
+    "date": "2026-11-30",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/8083fa37-246f-4ecd-8460-5f08e72fb711/Notification%20no.%2052%20English_0001.pdf"
+   },
+   {
+    "number": "53/2026-27",
+    "title": "Extension of Minimum Import Price (MIP) Condition of specific items covered under Chapter 29 of ITC HS, 2022, Schedule -I (Import Policy)- regarding.",
+    "date": "2026-11-30",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/173e0807-22e7-4b88-adaf-fae66bd67791/Notification%2053%20in%20english_0001.pdf"
+   },
+   {
+    "number": "51/2026-27",
+    "title": "Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of ITC (HS), 2022- reg.",
+    "date": "2026-11-25",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/fa1ec280-9b46-4147-8346-278db70085c1/Notification%20No.%2051_0001.pdf"
+   },
+   {
+    "number": "50/2026-27",
+    "title": "Amendment in Import Policy Condition of Cut Flowers under HS Code 0603 of Chapter 06 of ITC (HS), 2022, Schedule-I (Import Policy). -reg.",
+    "date": "2026-11-19",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/fcccc4d1-a017-4b8a-80f4-9a026844f59e/Notification%2050_0001.pdf"
+   },
+   {
+    "number": "49/2026-27",
+    "title": "Amendment in Export Policy of Waste and Scrap of Primary Cells, Primary Batteries and Electric Accumulators (Lithium-Ion Battery Black Mass) under ITC (HS) 85491400 - regarding.",
+    "date": "2026-11-10",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/58145d8f-19de-4e3a-b7ba-95fdb2ed5ea4/Notification%20No.%2049%20of%202026-2027.pdf"
+   },
+   {
+    "number": "",
+    "title": "Amendment in Export Policy Condition under HSN 1006 of Schedule-II (Export Policy), ITC(HS) 2022",
+    "date": "2026-11-09",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/cb4cd780-0df6-435b-a4dc-b7d8b7ef99d2/Nofication%2047%2C%20English.pdf"
+   },
+   {
+    "number": "",
+    "title": "Streamlining of Halal Certification Process for Meat and Meat Products- reg.",
+    "date": "2026-11-09",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/b7983b2b-f1ee-4b0d-9320-8037ed41bceb/Halal%20English%20Notification.pdf"
+   },
+   {
+    "number": "46/2026-27",
+    "title": "Amendment in Export Policy of Agarwood under Chapter 12, Schedule-2 ITC (HS) Export Policy, 2022",
+    "date": "2026-10-30",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/c60ba995-92dc-4908-bae0-25b2bf4d1956/Notification%2046%20Dt%2030%20Oct%202026%20English.pdf"
+   },
+   {
+    "number": "45/2026-27",
+    "title": "Amendment in import policy of raw sugar classified under Exim Code 170114 of Chapter 17 of Schedule–1 (Import Policy) of ITC (HS), 2022- reg.",
+    "date": "2026-10-19",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/91d58a2c-6caa-4ba0-a5c2-dc0493e06010/Eng%20Notification%2045_0001%20(1).pdf"
+   }
+  ],
+  "public-notice": [
+   {
+    "number": "44/2026-27",
+    "title": "Procedure for obtaining Registration Certificate for duty-free import of raw sugar (Exim Code 170114) under the monitoring-based mechanism up to 31.07.2027 – reg.",
+    "date": "2026-12-12",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/a648e4de-2f0c-4465-b1d7-28d503665321/Public%20Notice%20No-44%20(2).pdf"
+   },
+   {
+    "number": "43/2026-27",
+    "title": "Extension of timeline for surrender of unutilised TRQ quantity allocated for import of 10 LMT of Raw Sugar – reg.",
+    "date": "2026-11-25",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/2cadc777-2b3a-4430-9519-f991e4a01b1e/Public%20Notice%20No.%2043_0001.pdf"
+   },
+   {
+    "number": "42/2026-27",
+    "title": "Allocation of 8606 MTRV of raw cane sugar to USA under TRQ scheme for US fiscal year 2027",
+    "date": "2026-11-23",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/d4721628-51ce-4811-a6d2-27754ca6d236/Public%20Notice-42%20dt%2023-11-2026%20En.pdf"
+   },
+   {
+    "number": "41/2026-27",
+    "title": "Opening of one-time window for submission of applications for allocation of available quantity under TRQ Scheme for import of raw sugar - reg.",
+    "date": "2026-11-18",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/c8ccf867-ae1e-41ab-8f93-3d671115a128/PN-41_0001.pdf"
+   },
+   {
+    "number": "40/2026-27",
+    "title": "Amendments in Para 2.88 of Handbook of Procedures, 2023 and Appendix 2B of Foreign Trade Policy, 2023-reg.",
+    "date": "2026-11-13",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/beda87ac-499c-4fdc-9ef1-a90b8c0297a3/PN_0001.pdf"
+   },
+   {
+    "number": "39/2026-27",
+    "title": "Inviting TRQ Applications under India–United Kingdom Comprehensive Economic and Trade Agreement (CETA) for Calendar Year (CY) 2027 – reg.",
+    "date": "2026-11-06",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/871f8683-eda1-42ad-917d-46506ef66617/Scan_0194.pdf"
+   },
+   {
+    "number": "38/2026-27",
+    "title": "Amendment to Para 8.04(iii) of the Handbook of Procedures (HBP) 2023 – Mechanism for resolving Quality Complaints/Trade Disputes – reg.",
+    "date": "2026-11-03",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/b1bcd894-5ab1-4614-be70-7f565e764348/English%20PN_0001_0001.pdf"
+   },
+   {
+    "number": "37/2026-27",
+    "title": "Amendment to Chapter 10 of the Handbook of Procedures (HBP), 2023 – Extension of SCOMET Authorisation-based facilitation to eligible 4-Star and 5-Star Status Holders and extension of validity of General Authorisation for Export after Repair in India (GAER)",
+    "date": "2026-11-02",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/28624e0e-f35a-4ec1-9c04-6ece1f9af4f3/Public%20Notice%20No.37%20dated%2002.11.2026%20(English).pdf"
+   },
+   {
+    "number": "36/2026-27",
+    "title": "Fixation of four new Standard Input-Output Norms (SIONs) at SION Nos. A-3715, A-3716, A-3717 & A-3718 under \"Chemical and Allied Product\" (Product Code-'A').",
+    "date": "2026-10-23",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/48221271-6844-4069-9a0a-3fe0f55983a9/Public%20Notice%2036%20dated%2023.10.26-%20English.pdf"
+   },
+   {
+    "number": "35/2026-27",
+    "title": "Amendment to the provisions relating to PSIC requirements for import of metallic waste and scrap under the Handbook of Procedures, 2023 – reg.",
+    "date": "2026-10-21",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/617feb73-8869-4fbd-bb5b-f1b8a805d40b/PN%20-%2035-2026-27%20-%20English.pdf"
+   }
+  ],
+  "trade-notice": [
+   {
+    "number": "35/2026-27",
+    "title": "Amendments Guidelines for Market Access Support under Export Promotion Mission (EPM) — Niryat Disha",
+    "date": "2026-11-17",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/d185b3f0-b0a9-4f19-a455-862d6419e6b6/Trade%20Notice-%20MAS%20Amendment%2017.11.2026%20digitally%20signed.pdf"
+   },
+   {
+    "number": "36/2026-27",
+    "title": "Amendments in Guidelines for Facilitating Logistics Interventions for Freight and Transport (LIFT) under Export Promotion Mission (EPM) — Niryat Disha",
+    "date": "2026-11-17",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/2840b5f8-ae9f-4db9-b4f2-4c4c67b3e2f1/Trade%20Notice%2036%202026-27-%20digitally%20signed.pdf"
+   },
+   {
+    "number": "37/2026-27",
+    "title": "Amendments to the Guidelines for Trade Regulations, Accreditation and Compliance Enablement under Export Promotion Mission (EPM) -Niryat Disha",
+    "date": "2026-11-17",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/6c7db5e1-2378-422b-9d1a-5e58df86083a/Trade%20notice%2037%202026-27%20digitally%20signed.pdf"
+   },
+   {
+    "number": "34/2026-2027",
+    "title": "Electronic filing and Issuance of Preferential Certificate of Origin (CoO) under India-New Zealand Free Trade Agreement (India-NZ FTA) with effect from October 20, 2026 - regarding.",
+    "date": "2026-11-13",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/8426dabb-9e74-4990-af80-5a59b59cb920/Trade%20Notice%20dated%2013.11.2026_Ind-NZ%20CoO.pdf"
+   },
+   {
+    "number": "33/2026-27",
+    "title": "Constitution of Sub-Committee for Resilience & Logistics Intervention for Export Facilitation (RELIEF) under EXPORT PROMOTION MISSION – reg.",
+    "date": "2026-10-30",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/54c588a7-0fc0-4f2e-9229-a027c4f4f8b2/Trade%20Notice%2033%20Digitally%20signed.pdf"
+   },
+   {
+    "number": "",
+    "title": "Amendments and Clarifications to the Guidelines for Support for Alternative Trade Instruments under Export Promotion Mission (EPM) – Niryat Protsahan",
+    "date": "2026-10-26",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/20cb2f32-41ec-44eb-8f62-6e7fbe2bd4de/Signed-Trade%20Notice%20for%20Alternative%20Trade%20Instrument%20dt.%2026.10.2026.pdf"
+   },
+   {
+    "number": "31/2026-27",
+    "title": "Advisory against M/s Julfikar Fashions Limited, Bangladesh as per para 8.07 (d) of Foreign Trade Policy- 2023– reg.",
+    "date": "2026-10-21",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/7cd5d9bd-affd-4732-a3ce-74d9bcdca02b/Trade%20Notice%2031.pdf"
+   },
+   {
+    "number": "30/2026-27",
+    "title": "Simplified procedure for expedited issuance of import authorisations for silver bullion under ITC(HS) 7106 – reg.",
+    "date": "2026-10-13",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/c4e3175a-92a8-4958-86c4-04fe8de32ec3/Trade%20Notice%20No%2030%20-%202026-27.pdf"
+   },
+   {
+    "number": "29/2026-27",
+    "title": "Revised composition of the Sub-Committee on Trade Finance under the Niryat Protsahan sub-scheme of the Export Promotion Mission (EPM) – reg.",
+    "date": "2026-10-01",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/bcb49d0d-3cdd-415c-8d4a-3d9a7007c7ef/Trade%20Notice%20_Sub-committee%20signed.pdf"
+   },
+   {
+    "number": "28/2026-27",
+    "title": "Revision in Timeline for Issuance of PSIC and One-time Relaxation for Issuance of Backlog PSICs-reg.",
+    "date": "2026-09-16",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/98942b09-a8ed-4821-bfa3-37c49be3d253/Revised%20Trade%20Notice%20%20no%2028%20PSIA_PSIC%20Signed.pdf"
+   }
+  ],
+  "circular": [
+   {
+    "number": "02/2026-27",
+    "title": "Clarification on import of Silver under ITC(HS) 71069221 against Import Authorisation for import of Restricted items issued by DGFT- reg.",
+    "date": "2026-10-09",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/80fbcd83-e686-4e09-b12b-3d7544a0b1bd/Circular%2002%20-%20Clarification%20on%20import%20of%20Silver%20under%20ITCHS%2071069221.pdf"
+   },
+   {
+    "number": "01/2026-27",
+    "title": "Clarification on Eligibility of New ECGC Whole Turnover Policy under Component II of the Resilience & Logistics Intervention for Export Facilitation (RELIEF) under Export Promotion Mission (EPM)",
+    "date": "2026-04-15",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/e0e2876a-867a-4ced-9509-20eb8731aaf7/Circular%2001-%20Clarification%20on%20EPM%20RELIEF%20Component-II%2015Apr2026-%20English.pdf"
+   },
+   {
+    "number": "",
+    "title": "EPCG Scheme - Relief in Average EO in terms of the para 5.17(a) of Hand Book of Procedures (HBP) of FTP, 2023.",
+    "date": "2026-02-26",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/6626fbc5-754f-434a-8a3c-fb4faf305c33/Policy%20Circular%20No.%2010%20(2025-26).pdf"
+   },
+   {
+    "number": "09/2025-26",
+    "title": "Clarification on the Warehousing of Chemicals under Para 2.36(a) of Foreign Trade Policy (FTP) 2023 - reg.",
+    "date": "2026-02-06",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/83e77f34-5b04-4e91-adf6-e0a76c4591b3/Poilcy%20Circular%209_0001.pdf"
+   },
+   {
+    "number": "08/2025-26",
+    "title": "Procedure for implementation of Import Management System for import of restricted IT Hardware (viz. Laptops, Tablets, All-in-one Personal Computers, Ultra small form factor computers and Servers under HSN 8471) for the calendar year 2026 - reg.",
+    "date": "2025-12-17",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/f78ef3ca-260e-44ce-bda6-7dde365c1144/Policy%20Circular%20No.%2008_0001.pdf"
+   },
+   {
+    "number": "07/2025-26",
+    "title": "Clarification and redemption of Advance Authorizations impacted by Erstwhile Rule 96(10) of the CGST Rules and Imports Effected between October 13,17 to January 09, 2019.",
+    "date": "2025-11-11",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/fbf770bb-54d1-454d-ab51-5e5c39112d70/clarification%20on%20redemption.pdf"
+   },
+   {
+    "number": "06/2025-26",
+    "title": "Clarification regarding applicability of restriction on Silver Jewellery imposed vide Notification No. 34/2025-26 dated 24.09.2025 - Reg.",
+    "date": "2025-10-27",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/b056464f-33d3-444e-ba37-6d22f5963e40/Silver%20Jewellery_0001.pdf"
+   },
+   {
+    "number": "05/2025-26",
+    "title": "Clarification Regarding Ineligibility of Spices for Import under Duty-Free Import Authorisation (DFIA) - reg.",
+    "date": "2025-09-22",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/7c480424-282b-4903-9a83-5c1dc590556f/clarification%20Regarding%20%20ineligibilityog%20spices.pdf"
+   },
+   {
+    "number": "04/2025-26",
+    "title": "Clarification regarding applicability of Minimum Import Price (MIP) on Virgin Multilayer Paper Board (VPB) imposed vide Notification No. 26/2025-26 dated 22.08.2025 - Reg.",
+    "date": "2025-09-03",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/3c5fd822-b74e-4da5-8b6b-f699acd14677/Policy%20Circular%20No.%2004_0001_0001.pdf"
+   },
+   {
+    "number": "03/2025-26",
+    "title": "Clarification regarding Export of \"Organic Textiles\" - regarding.",
+    "date": "2025-07-31",
+    "url": "https://content.dgft.gov.in/Website/dgftprod/41f9d87d-abd9-4593-b91b-76130a25bd27/Policy%20circular%20dated%2031.07.2025.pdf"
+   }
+  ]
+ }
 }
