@@ -2,7 +2,7 @@ name: Update DGFT notices
 
 on:
   schedule:
-    - cron: "7,37 * * * *"
+    - cron: "15 3,11 * * *" # 8:45 AM and 4:45 PM IST
   workflow_dispatch:
 
 permissions:
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Read DGFT notices
         run: python3 scripts/fetch_notices.py
       - name: Save and publish if anything changed
