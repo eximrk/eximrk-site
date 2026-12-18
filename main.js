@@ -62,3 +62,40 @@ if (boxes.length) fetch('/data/notices.json', { cache: 'no-cache' }).then(functi
     p.textContent = 'Last new item picked up ' + new Date(d.updated).toLocaleString('en-IN', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', timeZone: 'Asia/Kolkata' }) + ' IST.';
   });
 }).catch(function () {});
+// Export realisation calculator
+var calc = document.getElementById('calc');
+if (calc) calc.addEventListener('submit', function (e) {
+  e.preventDefault();
+  var out = document.getElementById('calc-out'), v = calc.ship.value;
+  out.textContent = '';
+  if (!v) { out.textContent = 'Enter the date of shipment.'; return; }
+  var p = v.split('-').map(Number), ship = Date.UTC(p[0], p[1] - 1, p[2]);
+  if (ship < Date.UTC(2026, 9, 1)) {
+    out.textContent = 'This calculator covers goods shipped on or after 1 October 2026. For an earlier shipment, check the rule that applied on the shipment date with your bank.';
+    return;
+  }
+  var months = +calc.querySelector('input[name=cur]:checked').value;
+  var last = new Date(Date.UTC(p[0], p[1] - 1 + months + 1, 0)).getUTCDate();
+  var due = Date.UTC(p[0], p[1] - 1 + months, Math.min(p[2], last));
+  var t = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' }).split('-').map(Number);
+  var days = Math.round((due - Date.UTC(t[0], t[1] - 1, t[2])) / 864e5);
+  var fmt = new Date(due).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  var a = document.createElement('p'), b = document.createElement('p'), c = document.createElement('p');
+  a.textContent = 'Realise the full export value by';
+  b.className = 'due'; b.textContent = fmt;
+  c.textContent = months + ' months from shipment. ' + (days > 30 ? days + ' days from today.' :
+    days >= 0 ? 'Only ' + days + (days === 1 ? ' day' : ' days') + ' left. Follow up with your buyer and bank now.' :
+    'This date passed ' + -days + (days === -1 ? ' day' : ' days') + ' ago. Speak to your AD bank about the open bill.');
+  if (days < 0) b.className += ' late';
+  out.append(a, b, c);
+});
+// Glossary search
+var gfind = document.getElementById('gfind');
+if (gfind) gfind.addEventListener('input', function () {
+  var q = gfind.value.trim().toLowerCase(), shown = 0;
+  document.querySelectorAll('.gloss > div').forEach(function (d) {
+    var hit = !q || d.textContent.toLowerCase().indexOf(q) > -1;
+    d.hidden = !hit; if (hit) shown++;
+  });
+  document.getElementById('gnone').hidden = shown > 0;
+});
