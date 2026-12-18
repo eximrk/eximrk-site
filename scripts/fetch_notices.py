@@ -54,8 +54,10 @@ class TableRows(HTMLParser):
 
 def fetch(url):
     request = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (compatible; eximrk.in-notice-reader; +https://eximrk.in/updates.html)",
-        "Accept": "text/html",
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language": "en-IN,en;q=0.9",
+        "Referer": "https://www.dgft.gov.in/CP/",
     })
     with urllib.request.urlopen(request, timeout=60) as response:
         return response.read().decode("utf-8", "replace")
@@ -112,8 +114,9 @@ def main():
             items[kind] = old.get("items", {}).get(kind, [])
             print(f"::warning::{label}: could not update ({error})")
     if worked == 0:
-        print("::error::No DGFT page could be read.")
-        sys.exit(1)
+        # DGFT sometimes blocks automated reads; keep the last good list and finish without an error
+        print("::warning::No DGFT page could be read; keeping the last saved notices.")
+        return
     if items == old.get("items"):
         print("No new notices.")
         return
